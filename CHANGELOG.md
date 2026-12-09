@@ -5,6 +5,46 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [9.2.0] - 2026-12-09
+
+- Android SDK version: 20.1.0
+- iOS SDK version: 9.0.3
+
+### Flutter
+
+#### Breaking
+
+- The minimum supported iOS version is now 15.0 (was 13.0), as required by the iOS SDK. Apps that still support iOS 13 or 14 must raise their deployment target to 15.0
+
+### Android
+
+#### Added
+
+- Added `Talsec.decryptPackedData(data: ByteArray): PackedDataResult` to decrypt data protected by an app-bound key
+
+#### Changed
+
+- On Android 13 and lower, a window protected with `blockScreenControl` is exposed to accessibility services as a single empty node instead of its individual views
+- Renamed `ThreatListener.ThreatDetected.onMalware` parameter from `packageInfo` to `suspiciousApps`
+- Updated the attestation key revocation list used by bootloader detection (2026-12-01)
+- Updated `OpenSSL` to version 3.5.10 and `curl` to version 8.23.0
+
+#### Fixed
+
+- Fixed `blockScreenControl` and `blockScreenCapture` not protecting dialogs and modals opened on top of the activity
+- Fixed on Android 13 and lower, content of a window protected with `blockScreenControl` could be read by accessibility services. The window is now exposed to them as a single empty node
+- Fixed ANR on Android 14 and higher when a screenshot or screen recording was detected [Issue 246](https://github.com/talsec/Free-RASP-Flutter/issues/246)
+
+### iOS
+
+#### Breaking
+
+- The minimum supported iOS version is now 15.0 (was 13.0). Apps that still support iOS 13 or 14 must raise their deployment target to 15.0 to use this version.
+
+#### Fixed
+
+- Fixed screen recording not being detected on iOS 17 and earlier when the recording started before the app launched or while the app was in the background.
+
 ## [9.1.0] - 2026-11-20
 
 - Android SDK version: 20.0.1
