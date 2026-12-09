@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2 effective-5.10 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)
-// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name TalsecRuntime
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name TalsecRuntime
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
 import CryptoKit
 import Darwin
 import Foundation
@@ -20,7 +20,7 @@ import _StringProcessing
 import _SwiftConcurrencyShims
 import zlib
 public protocol SecurityThreatHandler {
-  func threatDetected(_ securityThreat: TalsecRuntime.SecurityThreat)
+  func threatDetected(_ securityThreat: TalsecRuntime::SecurityThreat)
 }
 public protocol RaspExecutionState {
   func onCriticalChecksFinished()
@@ -31,23 +31,21 @@ public protocol RaspExecutionState {
   @objc deinit
 }
 public struct TalsecConfig {
-  public let appBundleIds: [Swift.String]
-  public let appTeamId: Swift.String
-  public let watcherMailAddress: Swift.String?
-  public let isProd: Swift.Bool?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(appBundleIds: [Swift.String], appTeamId: Swift.String, watcherMailAddress: Swift.String?, isProd: Swift.Bool? = true)
-  #endif
+  public let appBundleIds: [Swift::String]
+  public let appTeamId: Swift::String
+  public let watcherMailAddress: Swift::String?
+  public let isProd: Swift::Bool?
+  public init(appBundleIds: [Swift::String], appTeamId: Swift::String, watcherMailAddress: Swift::String?, isProd: Swift::Bool? = true)
 }
 @_hasMissingDesignatedInitializers public class Talsec {
-  public static func start(config: TalsecRuntime.TalsecConfig)
-  public static func blockScreenCapture(enable: Swift.Bool, window: UIKit.UIWindow)
-  public static func isScreenCaptureBlocked(in window: UIKit.UIWindow) -> Swift.Bool
-  public static func storeExternalId(externalId: Swift.String)
+  public static func start(config: TalsecRuntime::TalsecConfig)
+  public static func blockScreenCapture(enable: Swift::Bool, window: UIKit::UIWindow)
+  public static func isScreenCaptureBlocked(in window: UIKit::UIWindow) -> Swift::Bool
+  public static func storeExternalId(externalId: Swift::String)
   public static func removeExternalId()
   @objc deinit
 }
-public enum SecurityThreat : Swift.String, Swift.Codable, Swift.CaseIterable, Swift.Equatable {
+public enum SecurityThreat : Swift::String, Swift::Codable, Swift::CaseIterable, Swift::Equatable {
   case signature
   case jailbreak
   case debugger
@@ -63,21 +61,19 @@ public enum SecurityThreat : Swift.String, Swift.Codable, Swift.CaseIterable, Sw
   case screenshot
   case screenRecording
   case timeSpoofing
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init?(rawValue: Swift.String)
-  #endif
-  public typealias AllCases = [TalsecRuntime.SecurityThreat]
-  public typealias RawValue = Swift.String
-  nonisolated public static var allCases: [TalsecRuntime.SecurityThreat] {
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [TalsecRuntime::SecurityThreat]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [TalsecRuntime::SecurityThreat] {
     get
   }
-  public var rawValue: Swift.String {
+  public var rawValue: Swift::String {
     get
   }
 }
-public struct ScreenCaptureBlockError : Swift.Error, Swift.Equatable {
-  public let message: Swift.String
-  public static func == (a: TalsecRuntime.ScreenCaptureBlockError, b: TalsecRuntime.ScreenCaptureBlockError) -> Swift.Bool
+public struct ScreenCaptureBlockError : Swift::Error, Swift::Equatable {
+  public let message: Swift::String
+  public static func == (a: TalsecRuntime::ScreenCaptureBlockError, b: TalsecRuntime::ScreenCaptureBlockError) -> Swift::Bool
 }
-extension TalsecRuntime.SecurityThreat : Swift.Hashable {}
-extension TalsecRuntime.SecurityThreat : Swift.RawRepresentable {}
+extension TalsecRuntime::SecurityThreat : Swift::Hashable {}
+extension TalsecRuntime::SecurityThreat : Swift::RawRepresentable {}

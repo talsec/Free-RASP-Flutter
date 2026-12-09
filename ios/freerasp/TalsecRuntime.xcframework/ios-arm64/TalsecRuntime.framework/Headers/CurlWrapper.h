@@ -16,7 +16,7 @@
 #include <unistd.h>
 #include <string.h>
 
-struct UgxhwhvOhroe {
+struct mTQTKlTezOgO {
     char *memory;
     size_t size;
     CURLcode ret;

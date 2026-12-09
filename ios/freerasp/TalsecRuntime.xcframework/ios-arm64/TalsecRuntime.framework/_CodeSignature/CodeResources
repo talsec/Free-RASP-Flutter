@@ -14,11 +14,11 @@
 		</data>
 		<key>Headers/CurlWrapper.h</key>
 		<data>
-		vSBRheON2zjP3yH8uGX5yujeEDg=
+		lplUOTYQSSRPHOqFFnXMzsjC4K0=
 		</data>
 		<key>Headers/TalsecRuntime-Swift.h</key>
 		<data>
-		o6yKeLEZK8MmHwovMuy8P3Q9sIc=
+		BBT9ny3pusd3gh5EZ8MqA9wQjXc=
 		</data>
 		<key>Headers/TalsecRuntime_iOS.h</key>
 		<data>
@@ -74,27 +74,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		rouwlabfdrcWzH45JxB5MbJLF+I=
+		v3egN6Yf51N5kQ6yrkilINa75oY=
 		</data>
 		<key>Modules/TalsecRuntime.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		tztXE6/bWN1ODuWcMiP9JfKm2Ek=
+		uQyfdGRaSJnF+T3cvJxUAMFFfaQ=
 		</data>
 		<key>Modules/TalsecRuntime.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		lPhK5qNMBUPKqqva0X4WbyZnLTI=
+		AV+ltrBNDmA2xa78gB8yet2eGEo=
 		</data>
 		<key>Modules/TalsecRuntime.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		D38D70LCiMojKWad9LP3tRhpNu8=
+		eu8jCmCHsXyU2nl3O16jPFvogbU=
 		</data>
 		<key>Modules/TalsecRuntime.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		lPhK5qNMBUPKqqva0X4WbyZnLTI=
+		AV+ltrBNDmA2xa78gB8yet2eGEo=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		5Cqpp15x1ZBnDyj7LgQmZiSGNYI=
+		DpT+o9YbEje3tGMOforxS6SnZzc=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -129,14 +129,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iFbKu0aP6Uz81r0Xk+HbbQTY/bn6M2emcwi9jaNoR0U=
+			M74RyJJJj6TyCRyu24LMuN4WYegvhsjzOgZKHluSgno=
 			</data>
 		</dict>
 		<key>Headers/TalsecRuntime-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			soQqYczT9RLFzQwOIOBfFtc++6Ale+vdHBcLrEGYryo=
+			LlH+ry8qjFbNW6psLdDIBq8u/i4HycbkhV4tQOXPV1E=
 			</data>
 		</dict>
 		<key>Headers/TalsecRuntime_iOS.h</key>
@@ -234,35 +234,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qGwmbbzmSpz26kerqE0h1zGvWiJebCyGNOZLfmUhwqU=
+			Q6XkyROBWobVVssb1Ty74Wp3/a8De9BLtvlwu+rkzWM=
 			</data>
 		</dict>
 		<key>Modules/TalsecRuntime.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dGmPEycYu1cRKIIgPQ7lKJ2gOAGJFUeYM2jZe4Q8iUo=
+			Zu0rSK5Kl7VYsjxjAD2Z74gR7L6ZKF/3BV4WrnFyEcs=
 			</data>
 		</dict>
 		<key>Modules/TalsecRuntime.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zm5Bjvny6tMuyccau7y+Et5UnoeXJpDW/BdDH7GHkKI=
+			M5k2V10oV8102LSTmXwns7XYIrK6GnLZFFjLlKn8LrI=
 			</data>
 		</dict>
 		<key>Modules/TalsecRuntime.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dGmPEycYu1cRKIIgPQ7lKJ2gOAGJFUeYM2jZe4Q8iUo=
+			Zu0rSK5Kl7VYsjxjAD2Z74gR7L6ZKF/3BV4WrnFyEcs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gTx9ZhrwHS0hTBeJb6E3ARK3htBrD87Dc2RxPvTKaGE=
+			Cx7OKwHb0RDQDvIIDAJXTOBLBgWImnvkdfW1ueW83WQ=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
