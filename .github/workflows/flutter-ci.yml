@@ -175,5 +175,7 @@ jobs:
           set -euo pipefail
           flutter create --platforms=ios "$RUNNER_TEMP/spm_consumer"
           cd "$RUNNER_TEMP/spm_consumer"
+          # freerasp requires iOS 15.0, while the generated app targets 13.0
+          sed -i '' 's/IPHONEOS_DEPLOYMENT_TARGET = 13.0;/IPHONEOS_DEPLOYMENT_TARGET = 15.0;/' ios/Runner.xcodeproj/project.pbxproj
           flutter pub add freerasp --path "$GITHUB_WORKSPACE"
           flutter build ios --release --no-codesign
