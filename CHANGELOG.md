@@ -16,6 +16,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The minimum supported iOS version is now 15.0 (was 13.0), as required by the iOS SDK. Apps that still support iOS 13 or 14 must raise their deployment target to 15.0
 
+#### Added
+
+- `Talsec.decryptPackedData()` to decrypt data protected with a key bound to your app (Android only). It returns the decrypted bytes and throws the new `PackedDataFailureException` when the input is invalid, the key decryption failed or the data failed authentication
+
 ### Android
 
 #### Added
