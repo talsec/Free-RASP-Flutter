@@ -18,9 +18,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Android
 
+#### Added
+
+- Added `Talsec.decryptPackedData(data: ByteArray): PackedDataResult` to decrypt data protected by an app-bound key
+
 #### Changed
 
 - On Android 13 and lower, a window protected with `blockScreenControl` is exposed to accessibility services as a single empty node instead of its individual views
+- Renamed `ThreatListener.ThreatDetected.onMalware` parameter from `packageInfo` to `suspiciousApps`
 - Updated the attestation key revocation list used by bootloader detection (2026-12-01)
 - Updated `OpenSSL` to version 3.5.10 and `curl` to version 8.23.0
 
