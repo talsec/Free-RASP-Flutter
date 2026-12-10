@@ -379,6 +379,7 @@ void main() {
       'stopOngoingCallDetection': talsec.stopOngoingCallDetection,
       'addToWhitelist': () => talsec.addToWhitelist('com.example.app'),
       'getAppIcon': () => talsec.getAppIcon('com.example.app'),
+      'decryptPackedData': () => talsec.decryptPackedData(Uint8List(0)),
     };
 
     for (final entry in calls.entries) {

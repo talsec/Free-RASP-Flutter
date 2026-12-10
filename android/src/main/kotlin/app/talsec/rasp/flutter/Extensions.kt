@@ -5,6 +5,7 @@ import android.content.pm.PackageInfo
 import android.os.Build
 import app.talsec.rasp.security.api.ExternalIdResult
 import app.talsec.rasp.security.api.MalwareScanScope
+import app.talsec.rasp.security.api.PackedDataResult
 import app.talsec.rasp.security.api.ReasonMode
 import app.talsec.rasp.security.api.ScopeType
 import app.talsec.rasp.security.api.SuspiciousAppDetectionConfig
@@ -82,6 +83,20 @@ internal fun ExternalIdResult.resolve(result: MethodChannel.Result) {
     when (this) {
         is ExternalIdResult.Success -> result.success(null)
         is ExternalIdResult.Error -> result.error("external-id-failure", this.errorMsg, null)
+    }
+}
+
+/**
+ * Resolves the result of a decryptPackedData operation and sends it back to the Flutter side.
+ * If the [PackedDataResult] is [PackedDataResult.Success], it sends the decrypted bytes using success.
+ * If the [PackedDataResult] is [PackedDataResult.Error], it sends the result using error.
+ *
+ * @param result The [MethodChannel.Result] handler to send the result/error to.
+ */
+internal fun PackedDataResult.resolve(result: MethodChannel.Result) {
+    when (this) {
+        is PackedDataResult.Success -> result.success(this.data)
+        is PackedDataResult.Error -> result.error("packed-data-failure", this.errorMsg, null)
     }
 }
 
