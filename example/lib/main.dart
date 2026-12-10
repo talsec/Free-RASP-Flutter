@@ -1,6 +1,7 @@
 // ignore_for_file: public_member_api_docs, avoid_redundant_argument_values
 
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -106,6 +107,25 @@ class _HomePageState extends ConsumerState<HomePage> {
     super.dispose();
   }
 
+  /// Demonstrates [Talsec.decryptPackedData] (Android only).
+  ///
+  /// Valid packed data is issued by the backend, so this demo passes arbitrary
+  /// bytes and shows the failure reported by the SDK.
+  Future<void> _decryptPackedData(BuildContext context) async {
+    final messenger = ScaffoldMessenger.of(context);
+    try {
+      final data = await Talsec.instance
+          .decryptPackedData(Uint8List.fromList([1, 2, 3, 4]));
+      messenger.showSnackBar(
+        SnackBar(content: Text('Decrypted ${data.length} bytes')),
+      );
+    } on PackedDataFailureException catch (e) {
+      messenger.showSnackBar(
+        SnackBar(content: Text('Packed data failure: ${e.message}')),
+      );
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final threatState = ref.watch(threatProvider);
@@ -183,6 +203,11 @@ class _HomePageState extends ConsumerState<HomePage> {
                   const SizedBox(height: 16),
                 ],
               ),
+              if (Platform.isAndroid)
+                ElevatedButton(
+                  onPressed: () => _decryptPackedData(context),
+                  child: const Text('Decrypt packed data'),
+                ),
               Padding(
                 padding:
                     const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
