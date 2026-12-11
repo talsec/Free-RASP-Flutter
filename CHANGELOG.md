@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Android
+
+#### Fixed
+
+- The plugin failed to build with Android Gradle Plugin 9 when built-in Kotlin is enabled (`android.builtInKotlin=true`, the AGP 9 default). It now builds with both built-in Kotlin and the Kotlin Gradle Plugin (AGP 8, or AGP 9 with `android.builtInKotlin=false`)
+- Flutter no longer warns that the plugin applies the Kotlin Gradle Plugin
+
 ## [9.2.0] - 2026-12-09
 
 - Android SDK version: 20.1.0
