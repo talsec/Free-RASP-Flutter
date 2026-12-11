@@ -2217,13 +2217,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -2301,6 +2294,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -2420,13 +2420,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Error",
             "printedName": "Error",
             "usr": "s:s5ErrorP",
@@ -2438,6 +2431,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2511,195 +2511,39 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Decodable",
-            "printedName": "Decodable",
-            "usr": "s:Se",
-            "mangledName": "$sSe"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Encodable",
-            "printedName": "Encodable",
-            "usr": "s:SE",
-            "mangledName": "$sSE"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CodingKeyRepresentable",
-            "printedName": "CodingKeyRepresentable",
-            "usr": "s:s22CodingKeyRepresentableP",
-            "mangledName": "$ss22CodingKeyRepresentableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_HasContiguousBytes",
-            "printedName": "_HasContiguousBytes",
-            "usr": "s:s19_HasContiguousBytesP",
-            "mangledName": "$ss19_HasContiguousBytesP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomReflectable",
-            "printedName": "CustomReflectable",
-            "usr": "s:s17CustomReflectableP",
-            "mangledName": "$ss17CustomReflectableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_CustomPlaygroundQuickLookable",
-            "printedName": "_CustomPlaygroundQuickLookable",
-            "usr": "s:s30_CustomPlaygroundQuickLookableP",
-            "mangledName": "$ss30_CustomPlaygroundQuickLookableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "TextOutputStream",
-            "printedName": "TextOutputStream",
-            "usr": "s:s16TextOutputStreamP",
-            "mangledName": "$ss16TextOutputStreamP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "TextOutputStreamable",
-            "printedName": "TextOutputStreamable",
-            "usr": "s:s20TextOutputStreamableP",
-            "mangledName": "$ss20TextOutputStreamableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_ExpressibleByBuiltinUnicodeScalarLiteral",
-            "printedName": "_ExpressibleByBuiltinUnicodeScalarLiteral",
-            "usr": "s:s41_ExpressibleByBuiltinUnicodeScalarLiteralP",
-            "mangledName": "$ss41_ExpressibleByBuiltinUnicodeScalarLiteralP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_ExpressibleByBuiltinExtendedGraphemeClusterLiteral",
-            "printedName": "_ExpressibleByBuiltinExtendedGraphemeClusterLiteral",
-            "usr": "s:s51_ExpressibleByBuiltinExtendedGraphemeClusterLiteralP",
-            "mangledName": "$ss51_ExpressibleByBuiltinExtendedGraphemeClusterLiteralP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_ExpressibleByBuiltinStringLiteral",
-            "printedName": "_ExpressibleByBuiltinStringLiteral",
-            "usr": "s:s34_ExpressibleByBuiltinStringLiteralP",
-            "mangledName": "$ss34_ExpressibleByBuiltinStringLiteralP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "ExpressibleByStringLiteral",
-            "printedName": "ExpressibleByStringLiteral",
+            "name": "Transferable",
+            "printedName": "Transferable",
             "children": [
               {
                 "kind": "TypeWitness",
-                "name": "StringLiteralType",
-                "printedName": "StringLiteralType",
+                "name": "Representation",
+                "printedName": "Representation",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some CoreTransferable.TransferRepresentation",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TransferRepresentation",
+                        "printedName": "CoreTransferable.TransferRepresentation",
+                        "usr": "s:16CoreTransferable22TransferRepresentationP"
+                      }
+                    ]
                   }
                 ]
               }
             ],
-            "usr": "s:s26ExpressibleByStringLiteralP",
-            "mangledName": "$ss26ExpressibleByStringLiteralP"
+            "usr": "s:16CoreTransferable0B0P",
+            "mangledName": "$s16CoreTransferable0B0P"
           },
           {
             "kind": "Conformance",
-            "name": "ExpressibleByExtendedGraphemeClusterLiteral",
-            "printedName": "ExpressibleByExtendedGraphemeClusterLiteral",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "ExtendedGraphemeClusterLiteralType",
-                "printedName": "ExtendedGraphemeClusterLiteralType",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:s43ExpressibleByExtendedGraphemeClusterLiteralP",
-            "mangledName": "$ss43ExpressibleByExtendedGraphemeClusterLiteralP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "ExpressibleByUnicodeScalarLiteral",
-            "printedName": "ExpressibleByUnicodeScalarLiteral",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "UnicodeScalarLiteralType",
-                "printedName": "UnicodeScalarLiteralType",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:s33ExpressibleByUnicodeScalarLiteralP",
-            "mangledName": "$ss33ExpressibleByUnicodeScalarLiteralP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
           },
           {
             "kind": "Conformance",
@@ -2769,6 +2613,20 @@
             ],
             "usr": "s:SK",
             "mangledName": "$sSK"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CodingKeyRepresentable",
+            "printedName": "CodingKeyRepresentable",
+            "usr": "s:s22CodingKeyRepresentableP",
+            "mangledName": "$ss22CodingKeyRepresentableP"
           },
           {
             "kind": "Conformance",
@@ -2854,6 +2712,214 @@
           },
           {
             "kind": "Conformance",
+            "name": "Comparable",
+            "printedName": "Comparable",
+            "usr": "s:SL",
+            "mangledName": "$sSL"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomReflectable",
+            "printedName": "CustomReflectable",
+            "usr": "s:s17CustomReflectableP",
+            "mangledName": "$ss17CustomReflectableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByExtendedGraphemeClusterLiteral",
+            "printedName": "ExpressibleByExtendedGraphemeClusterLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ExtendedGraphemeClusterLiteralType",
+                "printedName": "ExtendedGraphemeClusterLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s43ExpressibleByExtendedGraphemeClusterLiteralP",
+            "mangledName": "$ss43ExpressibleByExtendedGraphemeClusterLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByStringInterpolation",
+            "printedName": "ExpressibleByStringInterpolation",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "StringInterpolation",
+                "printedName": "StringInterpolation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DefaultStringInterpolation",
+                    "printedName": "Swift.DefaultStringInterpolation",
+                    "usr": "s:s26DefaultStringInterpolationV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s32ExpressibleByStringInterpolationP",
+            "mangledName": "$ss32ExpressibleByStringInterpolationP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByStringLiteral",
+            "printedName": "ExpressibleByStringLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "StringLiteralType",
+                "printedName": "StringLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s26ExpressibleByStringLiteralP",
+            "mangledName": "$ss26ExpressibleByStringLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByUnicodeScalarLiteral",
+            "printedName": "ExpressibleByUnicodeScalarLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "UnicodeScalarLiteralType",
+                "printedName": "UnicodeScalarLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s33ExpressibleByUnicodeScalarLiteralP",
+            "mangledName": "$ss33ExpressibleByUnicodeScalarLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "LosslessStringConvertible",
+            "printedName": "LosslessStringConvertible",
+            "usr": "s:s25LosslessStringConvertibleP",
+            "mangledName": "$ss25LosslessStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "MirrorPath",
+            "printedName": "MirrorPath",
+            "usr": "s:s10MirrorPathP",
+            "mangledName": "$ss10MirrorPathP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RangeReplaceableCollection",
+            "printedName": "RangeReplaceableCollection",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "SubSequence",
+                "printedName": "SubSequence",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Substring",
+                    "printedName": "Swift.Substring",
+                    "usr": "s:Ss"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:Sm",
+            "mangledName": "$sSm"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Sequence",
             "printedName": "Sequence",
             "children": [
@@ -2886,20 +2952,6 @@
             ],
             "usr": "s:ST",
             "mangledName": "$sST"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Comparable",
-            "printedName": "Comparable",
-            "usr": "s:SL",
-            "mangledName": "$sSL"
           },
           {
             "kind": "Conformance",
@@ -2964,61 +3016,52 @@
           },
           {
             "kind": "Conformance",
-            "name": "ExpressibleByStringInterpolation",
-            "printedName": "ExpressibleByStringInterpolation",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "StringInterpolation",
-                "printedName": "StringInterpolation",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DefaultStringInterpolation",
-                    "printedName": "Swift.DefaultStringInterpolation",
-                    "usr": "s:s26DefaultStringInterpolationV"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:s32ExpressibleByStringInterpolationP",
-            "mangledName": "$ss32ExpressibleByStringInterpolationP"
+            "name": "TextOutputStream",
+            "printedName": "TextOutputStream",
+            "usr": "s:s16TextOutputStreamP",
+            "mangledName": "$ss16TextOutputStreamP"
           },
           {
             "kind": "Conformance",
-            "name": "LosslessStringConvertible",
-            "printedName": "LosslessStringConvertible",
-            "usr": "s:s25LosslessStringConvertibleP",
-            "mangledName": "$ss25LosslessStringConvertibleP"
+            "name": "TextOutputStreamable",
+            "printedName": "TextOutputStreamable",
+            "usr": "s:s20TextOutputStreamableP",
+            "mangledName": "$ss20TextOutputStreamableP"
           },
           {
             "kind": "Conformance",
-            "name": "RangeReplaceableCollection",
-            "printedName": "RangeReplaceableCollection",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "SubSequence",
-                "printedName": "SubSequence",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Substring",
-                    "printedName": "Swift.Substring",
-                    "usr": "s:Ss"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:Sm",
-            "mangledName": "$sSm"
+            "name": "_CustomPlaygroundQuickLookable",
+            "printedName": "_CustomPlaygroundQuickLookable",
+            "usr": "s:s30_CustomPlaygroundQuickLookableP",
+            "mangledName": "$ss30_CustomPlaygroundQuickLookableP"
           },
           {
             "kind": "Conformance",
-            "name": "MirrorPath",
-            "printedName": "MirrorPath",
-            "usr": "s:s10MirrorPathP",
-            "mangledName": "$ss10MirrorPathP"
+            "name": "_ExpressibleByBuiltinExtendedGraphemeClusterLiteral",
+            "printedName": "_ExpressibleByBuiltinExtendedGraphemeClusterLiteral",
+            "usr": "s:s51_ExpressibleByBuiltinExtendedGraphemeClusterLiteralP",
+            "mangledName": "$ss51_ExpressibleByBuiltinExtendedGraphemeClusterLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ExpressibleByBuiltinStringLiteral",
+            "printedName": "_ExpressibleByBuiltinStringLiteral",
+            "usr": "s:s34_ExpressibleByBuiltinStringLiteralP",
+            "mangledName": "$ss34_ExpressibleByBuiltinStringLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ExpressibleByBuiltinUnicodeScalarLiteral",
+            "printedName": "_ExpressibleByBuiltinUnicodeScalarLiteral",
+            "usr": "s:s41_ExpressibleByBuiltinUnicodeScalarLiteralP",
+            "mangledName": "$ss41_ExpressibleByBuiltinUnicodeScalarLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_HasContiguousBytes",
+            "printedName": "_HasContiguousBytes",
+            "usr": "s:s19_HasContiguousBytesP",
+            "mangledName": "$ss19_HasContiguousBytesP"
           },
           {
             "kind": "Conformance",
@@ -3041,42 +3084,6 @@
             ],
             "usr": "s:s21_ObjectiveCBridgeableP",
             "mangledName": "$ss21_ObjectiveCBridgeableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Transferable",
-            "printedName": "Transferable",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "Representation",
-                "printedName": "Representation",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "OpaqueTypeArchetype",
-                    "printedName": "some CoreTransferable.TransferRepresentation",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "TransferRepresentation",
-                        "printedName": "CoreTransferable.TransferRepresentation",
-                        "usr": "s:16CoreTransferable22TransferRepresentationP"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "usr": "s:16CoreTransferable0B0P",
-            "mangledName": "$s16CoreTransferable0B0P"
           }
         ]
       }
@@ -3085,945 +3092,973 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 243,
       "length": 13,
       "value": "\"development\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 279,
       "length": 12,
       "value": "\"production\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 312,
       "length": 10,
       "value": "\"disabled\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 575,
       "length": 24,
       "value": "\"keychain-access-groups\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 628,
       "length": 16,
       "value": "\"get-task-allow\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 675,
       "length": 17,
       "value": "\"aps-environment\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 722,
       "length": 24,
       "value": "\"application-identifier\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "BooleanLiteral",
       "offset": 1994,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2227,
       "length": 6,
       "value": "\"Name\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2259,
       "length": 11,
       "value": "\"AppIDName\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2296,
       "length": 29,
       "value": "\"ApplicationIdentifierPrefix\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2350,
       "length": 10,
       "value": "\"TeamName\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2392,
       "length": 16,
       "value": "\"TeamIdentifier\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2433,
       "length": 10,
       "value": "\"Platform\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2474,
       "length": 16,
       "value": "\"IsXcodeManaged\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2519,
       "length": 14,
       "value": "\"CreationDate\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2564,
       "length": 16,
       "value": "\"ExpirationDate\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2607,
       "length": 12,
       "value": "\"TimeToLive\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2640,
       "length": 6,
       "value": "\"UUID\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2670,
       "length": 9,
       "value": "\"Version\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Signature\/MobileProvision.swift",
       "kind": "StringLiteral",
       "offset": 2708,
       "length": 14,
       "value": "\"Entitlements\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/DynamicConfiguration\/DefaultConfig.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/DynamicConfiguration\/DefaultConfig.swift",
       "kind": "Array",
       "offset": 620,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/DynamicConfiguration\/DefaultConfig.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/DynamicConfiguration\/DefaultConfig.swift",
       "kind": "StringLiteral",
       "offset": 660,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/DynamicConfiguration\/DefaultConfig.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/DynamicConfiguration\/DefaultConfig.swift",
       "kind": "BooleanLiteral",
       "offset": 736,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 471,
       "length": 11,
       "value": "\"osVersion\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 511,
       "length": 14,
       "value": "\"manufacturer\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 547,
       "length": 7,
       "value": "\"model\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 901,
       "length": 10,
       "value": "\"security\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 938,
       "length": 12,
       "value": "\"biometrics\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 983,
       "length": 18,
       "value": "\"hwBackedKeychain\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 1067,
       "length": 18,
       "value": "\"webContentTiming\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 1111,
       "length": 11,
       "value": "\"darkSword\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 1898,
       "length": 18,
       "value": "\"endOfGracePeriod\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 2342,
       "length": 15,
       "value": "\"appIdentifier\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 2384,
       "length": 12,
       "value": "\"appVersion\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 8771,
       "length": 5,
       "value": "\"iOS\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 9290,
       "length": 7,
       "value": "\"en_US\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 9769,
       "length": 3,
       "value": "\".\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 9819,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10042,
       "length": 12,
       "value": "\"instanceId\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10078,
       "length": 9,
       "value": "\"eventId\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10114,
       "length": 12,
       "value": "\"deviceInfo\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10154,
       "length": 13,
       "value": "\"deviceState\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10191,
       "length": 9,
       "value": "\"appInfo\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10225,
       "length": 10,
       "value": "\"platform\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10261,
       "length": 11,
       "value": "\"occurence\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10303,
       "length": 16,
       "value": "\"incidentReport\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10342,
       "length": 8,
       "value": "\"checks\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10377,
       "length": 12,
       "value": "\"externalId\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10415,
       "length": 11,
       "value": "\"sessionId\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10589,
       "length": 10,
       "value": "\"deviceId\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10626,
       "length": 12,
       "value": "\"sdkVersion\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10666,
       "length": 13,
       "value": "\"sdkPlatform\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Report.swift",
       "kind": "StringLiteral",
       "offset": 10709,
       "length": 15,
       "value": "\"sdkIdentifier\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/DynamicConfiguration\/ConfigHandler.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/DynamicConfiguration\/ConfigHandler.swift",
       "kind": "StringLiteral",
       "offset": 1968,
       "length": 12,
       "value": "\"useWbcSign\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 413,
       "length": 5,
       "value": "\"iOS\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 927,
       "length": 7,
       "value": "\"en_US\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1182,
       "length": 12,
       "value": "\"instanceId\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1218,
       "length": 9,
       "value": "\"eventId\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1254,
       "length": 12,
       "value": "\"sdkVersion\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1291,
       "length": 10,
       "value": "\"platform\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1329,
       "length": 13,
       "value": "\"sdkPlatform\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1369,
       "length": 12,
       "value": "\"deviceInfo\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1409,
       "length": 13,
       "value": "\"deviceState\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1448,
       "length": 11,
       "value": "\"occurence\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1482,
       "length": 8,
       "value": "\"checks\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1515,
       "length": 10,
       "value": "\"deviceId\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1552,
       "length": 12,
       "value": "\"externalId\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Cryptogram\/ThreatFlags.swift",
       "kind": "StringLiteral",
       "offset": 1590,
       "length": 11,
       "value": "\"licensing\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/ScreenCapture\/ScreenCaptureReportRateLimiter.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/ScreenCapture\/ScreenCaptureReportRateLimiter.swift",
       "kind": "IntegerLiteral",
       "offset": 253,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
       "kind": "StringLiteral",
       "offset": 331,
       "length": 8,
       "value": "\"status\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
       "kind": "StringLiteral",
       "offset": 362,
       "length": 8,
       "value": "\"timeMs\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
       "kind": "StringLiteral",
       "offset": 955,
       "length": 8,
       "value": "\"status\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
       "kind": "StringLiteral",
       "offset": 986,
       "length": 8,
       "value": "\"timeMs\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
       "kind": "StringLiteral",
       "offset": 1015,
       "length": 6,
       "value": "\"fast\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
       "kind": "StringLiteral",
       "offset": 1047,
       "length": 11,
       "value": "\"postponed\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Report\/Check.swift",
       "kind": "BooleanLiteral",
       "offset": 1354,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPClient.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPClient.swift",
       "kind": "IntegerLiteral",
       "offset": 775,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPClient.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPClient.swift",
       "kind": "IntegerLiteral",
       "offset": 1522,
       "length": 3,
       "value": "123"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPClient.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPClient.swift",
       "kind": "BooleanLiteral",
       "offset": 4729,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 3270,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 3372,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 3476,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 3562,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 3649,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 3741,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 3831,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 3924,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 4319,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 4423,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 4532,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket.swift",
       "kind": "IntegerLiteral",
       "offset": 4627,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket+Data.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPPacket+Data.swift",
       "kind": "IntegerLiteral",
       "offset": 3301,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPTime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPTime.swift",
       "kind": "IntegerLiteral",
       "offset": 287,
       "length": 13,
       "value": "2208988800"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPTime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPTime.swift",
       "kind": "IntegerLiteral",
       "offset": 466,
       "length": 13,
       "value": "2085978496"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPTime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/NTP\/NTPTime.swift",
       "kind": "IntegerLiteral",
       "offset": 580,
       "length": 25,
       "value": "9487534653230284800"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/TimeSpoofingDetector.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/TimeManipulation\/TimeSpoofingDetector.swift",
       "kind": "IntegerLiteral",
       "offset": 417,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/AppValidator.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/AppValidator.swift",
       "kind": "FloatLiteral",
       "offset": 2792,
       "length": 4,
       "value": "0.05"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/AppValidator.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/AppValidator.swift",
       "kind": "IntegerLiteral",
       "offset": 2848,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/AppValidator.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/AppValidator.swift",
       "kind": "IntegerLiteral",
       "offset": 2852,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/RootHideWebContentTimingFeatureCheck.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/RootHideWebContentTimingFeatureCheck.swift",
       "kind": "Dictionary",
       "offset": 4237,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/RootHideWebContentTimingFeatureCheck.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Jailbreak\/RootHideWebContentTimingFeatureCheck.swift",
       "kind": "BooleanLiteral",
       "offset": 11148,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Threads\/WithLargeStack.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Threads\/WithLargeStack.swift",
       "kind": "IntegerLiteral",
       "offset": 213,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Threads\/WithLargeStack.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Threads\/WithLargeStack.swift",
       "kind": "IntegerLiteral",
       "offset": 217,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Threads\/WithLargeStack.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Threads\/WithLargeStack.swift",
       "kind": "IntegerLiteral",
       "offset": 224,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/FreeRASP\/TalsecRunner.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Threads\/WithLargeStack.swift",
+      "kind": "IntegerLiteral",
+      "offset": 952,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Threads\/WithLargeStack.swift",
+      "kind": "IntegerLiteral",
+      "offset": 956,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Threads\/WithLargeStack.swift",
+      "kind": "IntegerLiteral",
+      "offset": 963,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/FreeRASP\/TalsecRunner.swift",
       "kind": "BooleanLiteral",
       "offset": 477,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/RuntimeManipulation\/MSHookDetector.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/RuntimeManipulation\/MSHookDetector.swift",
       "kind": "Array",
       "offset": 260,
       "length": 254,
       "value": "[\"open\", \"openat\", \"read\", \"write\", \"stat\", \"lstat\", \"fstat\", \"ptrace\", \"sysctl\", \"sysctlbyname\", \"dlopen\", \"dlsym\", \"fork\", \"syscall\"]"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/ExternalId.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/ScreenCapture\/ScreenCaptureDetection.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1040,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/ExternalId.swift",
       "kind": "BooleanLiteral",
       "offset": 1265,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySession.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySession.swift",
       "kind": "StringLiteral",
       "offset": 421,
       "length": 10,
       "value": "\"sdkStart\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySession.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySession.swift",
       "kind": "StringLiteral",
       "offset": 459,
       "length": 17,
       "value": "\"lifespanExpired\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySession.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySession.swift",
       "kind": "StringLiteral",
       "offset": 506,
       "length": 19,
       "value": "\"criticalOperation\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySession.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySession.swift",
       "kind": "IntegerLiteral",
       "offset": 1217,
       "length": 3,
       "value": "120"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
       "kind": "StringLiteral",
       "offset": 289,
       "length": 14,
       "value": "\"appIntegrity\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
       "kind": "StringLiteral",
       "offset": 382,
       "length": 18,
       "value": "\"privilegedAccess\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
       "kind": "StringLiteral",
       "offset": 456,
       "length": 7,
       "value": "\"debug\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
       "kind": "StringLiteral",
       "offset": 562,
       "length": 7,
       "value": "\"hooks\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/SecurityThreat.swift",
       "kind": "StringLiteral",
       "offset": 909,
       "length": 15,
       "value": "\"deviceBinding\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "BooleanLiteral",
       "offset": 536,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "BooleanLiteral",
       "offset": 791,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "BooleanLiteral",
       "offset": 1045,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "BooleanLiteral",
       "offset": 4013,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "StringLiteral",
       "offset": 6602,
       "length": 6,
       "value": "\"Fast\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "StringLiteral",
       "offset": 6650,
       "length": 11,
       "value": "\"Postponed\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "BooleanLiteral",
       "offset": 12254,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "BooleanLiteral",
       "offset": 14151,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "Array",
       "offset": 14249,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "Array",
       "offset": 14278,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "StringLiteral",
       "offset": 17549,
       "length": 29,
       "value": "\"com.talsec.runtime.info-log\""
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "Dictionary",
       "offset": 17677,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "IntegerLiteral",
       "offset": 17737,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "BooleanLiteral",
-      "offset": 47312,
+      "offset": 47742,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "BooleanLiteral",
-      "offset": 48726,
+      "offset": 49156,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Runtime\/TalsecRuntime.swift",
       "kind": "BooleanLiteral",
-      "offset": 49613,
+      "offset": 50043,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySessionLifecycle.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySessionLifecycle.swift",
       "kind": "BooleanLiteral",
       "offset": 781,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tondik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySessionLifecycle.swift",
+      "filePath": "\/Volumes\/SSD\/runner-caches\/delivery\/actions-runner-tomik\/rasp-ios\/rasp-ios\/Talsec\/TalsecRuntime\/Classes\/Common\/SecuritySessionLifecycle.swift",
       "kind": "BooleanLiteral",
       "offset": 933,
       "length": 4,

@@ -13,5 +13,4 @@ framework module TalsecRuntime {
 
 module TalsecRuntime.Swift {
   header "TalsecRuntime-Swift.h"
-  requires objc
 }

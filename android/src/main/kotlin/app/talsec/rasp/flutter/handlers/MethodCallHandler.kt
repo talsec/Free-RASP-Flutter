@@ -117,6 +117,7 @@ internal class MethodCallHandler : MethodCallHandler, LifecycleEventObserver {
             "stopOngoingCallDetection" -> stopOngoingCallDetection(result)
             "storeExternalId" -> storeExternalId(call, result)
             "removeExternalId" -> removeExternalId(result)
+            "decryptPackedData" -> decryptPackedData(call, result)
             else -> result.notImplemented()
         }
     }
@@ -323,6 +324,20 @@ internal class MethodCallHandler : MethodCallHandler, LifecycleEventObserver {
                 return@runResultCatching
             }
             throw IllegalStateException("Unable to remove external ID - context is null")
+        }
+    }
+
+    /**
+     * Decrypts packed data, which is data protected with a key bound to the app.
+     * It does not require a running Talsec instance, so it can be called before `start`.
+     *
+     * @param call The method call containing the packed data.
+     * @param result The result handler of the method call.
+     */
+    private fun decryptPackedData(call: MethodCall, result: MethodChannel.Result) {
+        runResultCatching(result) {
+            val data = call.argument<ByteArray>("data") ?: throw NullPointerException("Packed data cannot be null.")
+            Talsec.decryptPackedData(data).resolve(result)
         }
     }
 }

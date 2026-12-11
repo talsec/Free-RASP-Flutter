@@ -349,6 +349,34 @@ class Talsec {
     }
   }
 
+  /// Decrypts packed [data], which is data protected with a key bound to your
+  /// app. The key is kept inside the freeRASP SDK.
+  ///
+  /// Returns the decrypted bytes. This method can be called before [start].
+  ///
+  /// Throws a [PackedDataFailureException] when the input is invalid, the key
+  /// decryption failed or the data failed authentication.
+  ///
+  /// Android only
+  Future<Uint8List> decryptPackedData(Uint8List data) async {
+    _checkAndroid();
+    try {
+      final result = await _methodChannel
+          .invokeMethod<Uint8List>('decryptPackedData', {'data': data});
+      if (result == null) {
+        throw const TalsecException(
+          message: 'decryptPackedData returned no result.',
+        );
+      }
+      return result;
+    } on PlatformException catch (e) {
+      if (e.code == 'packed-data-failure') {
+        throw PackedDataFailureException.fromPlatformException(e);
+      }
+      throw TalsecException.fromPlatformException(e);
+    }
+  }
+
   /// Removes the external ID.
   ///
   /// Throws a [ExternalIdFailureException] when removing failed.
