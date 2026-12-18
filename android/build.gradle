@@ -27,7 +27,12 @@ rootProject.allprojects {
 }
 
 apply plugin: 'com.android.library'
-apply plugin: 'kotlin-android'
+// AGP 9+ has built-in Kotlin, which registers the `kotlin` extension and rejects the Kotlin Gradle Plugin.
+// Apply the plugin only when nothing provides Kotlin yet (AGP 8, or AGP 9 with android.builtInKotlin=false).
+// Not written as `apply plugin:`: Flutter flags plugins whose build file has that line, even a conditional one.
+if (project.extensions.findByName('kotlin') == null) {
+    pluginManager.apply('org.jetbrains.kotlin.android')
+}
 apply plugin: 'app.talsec.plugin'
 
 android {
@@ -47,10 +52,6 @@ android {
         targetCompatibility JavaVersion.VERSION_17
     }
 
-    kotlinOptions {
-        jvmTarget = 17
-    }
-
     sourceSets {
         main.java.srcDirs += 'src/main/kotlin'
     }
@@ -67,6 +68,13 @@ android {
 
     lintOptions {
         disable 'InvalidPackage'
+    }
+}
+
+// Works with both built-in Kotlin and the Kotlin Gradle Plugin (2.0+)
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
     }
 }
 
